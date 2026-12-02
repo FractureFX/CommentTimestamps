@@ -1,0 +1,21 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "fracturefx.comment-timestamps",
+	"name": "Comment Timestamps",
+	"version": "v1.0.0",
+	"developer": "FractureFX",
+	"description": "See timestamps in comments!",
+	"links": {
+		"source": "https://github.com/FractureFX/CommentTimestamps"
+	},
+	"tags": ["offline", "utility", "enhancement"],
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
