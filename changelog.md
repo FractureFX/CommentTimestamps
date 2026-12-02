@@ -1,3 +1,6 @@
+# v1.0.2
+- More bugfixing
+
 # v1.0.1
 - Polishes
 

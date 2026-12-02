@@ -20,6 +20,11 @@ class $modify(MyCommentCell, CommentCell) {
 		if (!likesLabel) {
 			return;
 		}
+		auto mainMenu = Layer->getChildByID("main-menu");
+		if (!mainMenu) {
+			return;
+		}
+		auto lvlIdBtn = mainMenu->getChildByID("level-id-button");
 
 		auto likesPosY = likesLabel->getPositionY();
 		
@@ -31,9 +36,15 @@ class $modify(MyCommentCell, CommentCell) {
 		auto formattedTime = fmt::format("{:%Y-%m-%d %H:%M:%S}", localTime);
 		auto dateString = fmt::format("{} ({} ago)", formattedTime.c_str(), normalTimestamp);
 
-		dateLabel->setString(dateString.c_str());
 		if (isCompact) {
-			dateLabel->setPosition({280.f, likesPosY});
+			if (lvlIdBtn) {
+				dateLabel->setString(formattedTime.c_str());
+				dateLabel->setScale(0.35f);
+			}
+			else if (!lvlIdBtn) {
+				dateLabel->setString(dateString.c_str());
+				dateLabel->setPosition({280.f, likesPosY});
+			}
 		}
 	}
 };
