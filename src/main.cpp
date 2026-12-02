@@ -6,7 +6,7 @@ class $modify(MyCommentCell, CommentCell) {
 	void loadFromComment(GJComment* comment) {
 		CommentCell::loadFromComment(comment);
 
-		auto Layer = this->getChildByType<CCLayer>(1);
+		auto Layer = this->m_mainLayer;
 		if (!Layer) {
 			return;
 		}
