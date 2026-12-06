@@ -8,7 +8,7 @@
 	},
 	"id": "fracturefx.comment-timestamps",
 	"name": "Comment Timestamps",
-	"version": "v1.0.2",
+	"version": "v1.0.3",
 	"developer": "FractureFX",
 	"description": "See timestamps in comments!",
 	"links": {
@@ -17,5 +17,23 @@
 	"tags": ["offline", "utility", "enhancement"],
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"use12hr": {
+			"type": "bool",
+			"default": false,
+			"name": "Use 12-hour Time"
+		},
+		"otherDateformat": {
+			"type": "bool",
+			"default": false,
+			"name": "Use MM/DD/YYYY Format"
+		},
+		"ogTimeDisabled": {
+			"type": "bool",
+			"default": false,
+			"name": "Disable Original Timetstamp",
+			"description": "If true, disables orignal *x time ago* text."
+		}
 	}
 }

@@ -1,3 +1,6 @@
+# v1.0.3
+- Added some settings for timestamp display
+
 # v1.0.2
 - More bugfixing
 
