@@ -1,3 +1,7 @@
+# v1.0.4
+- Added UTC support
+- Added additional small tweaks
+
 # v1.0.3
 - Added some settings for timestamp display
 

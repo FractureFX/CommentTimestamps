@@ -8,7 +8,7 @@
 	},
 	"id": "fracturefx.comment-timestamps",
 	"name": "Comment Timestamps",
-	"version": "v1.0.3",
+	"version": "v1.0.4",
 	"developer": "FractureFX",
 	"description": "See timestamps in comments!",
 	"links": {
@@ -22,18 +22,26 @@
 		"use12hr": {
 			"type": "bool",
 			"default": false,
-			"name": "Use 12-hour Time"
+			"name": "Use 12-hour Time",
+			"description": "Uses 12-hour time format if enabled. If disabled, uses standard 24-hour time format."
 		},
 		"otherDateformat": {
 			"type": "bool",
 			"default": false,
-			"name": "Use MM/DD/YYYY Format"
+			"name": "Use MM/DD/YYYY Format",
+			"description": "Uses MM/DD/YYYY format if enabled. If disabled, uses standard YYYY-MM-DD format."
 		},
 		"ogTimeDisabled": {
 			"type": "bool",
 			"default": false,
 			"name": "Disable Original Timetstamp",
 			"description": "If true, disables orignal *x time ago* text."
+		},
+		"useUTC": {
+			"type": "bool",
+			"default": true,
+			"name": "Use UTC",
+			"description": "Uses UTC time for timestamps if enabled. If disabled, uses local time for timestamps."
 		}
 	}
 }
